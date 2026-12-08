@@ -2,3 +2,6 @@ node_modules/
 .env
 helper.md
 explain.md
+.agents/
+.aws/
+.codex/
